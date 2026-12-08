@@ -26,15 +26,12 @@ Database: SQLite, through Python's built-in sqlite3 module
 Interface: console (menu-driven)
 External dependencies: none
 Getting Started
-Clone the repository:
-bash
-git clone https://github.com/YOUR-USERNAME/campus-thrift-lost-and-found.git
-cd campus-thrift-lost-and-found
-Run the application:
+Download this project (click the green Code button, then Download ZIP) and unzip it.
+Open a terminal in the project folder and run:
 bash
 python main.py
 
-The database file campus.db is created automatically on first run.
+The database file campus.db is created automatically the first time you run it.
 
 Project Structure
 ui/              Console menus: forms, results, and error messages
@@ -95,6 +92,5 @@ Gideon Agbanga
 Fatoumata Dumbuya
 Rati Dhungana
 Pengfei Chen
-
 
 Developed for Object Oriented Design and Analysis, San Francisco Bay University, 2026.
