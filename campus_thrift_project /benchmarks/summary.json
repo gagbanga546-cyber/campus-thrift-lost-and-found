@@ -1,0 +1,29 @@
+{
+  "python": "3.12.5",
+  "machine": "Darwin x86_64",
+  "sizes": [
+    1000,
+    5000,
+    10000,
+    25000,
+    50000,
+    100000
+  ],
+  "slopes": {
+    "accept request": 0.8544402487014089,
+    "email lookup (full scan)": 1.0545017973811288,
+    "email lookup (indexed)": 0.03533888426242027,
+    "index build": 0.9786876632146748,
+    "index query": 1.0269727141023492,
+    "matching (top 10)": 1.0494947203851364,
+    "reverse matching": 0.9876284935059888,
+    "scan query (in memory)": 0.97841716828598,
+    "search (SQL filter)": 0.9772451097174737,
+    "search total": 1.0315083798761469,
+    "search: filter": 0.958407219216984,
+    "search: load items": 1.032573259877548,
+    "search: sort hits": 1.1471993521611903,
+    "top 10: heapq.nlargest": 0.8902121337583354,
+    "top 10: sorted()[:10]": 0.9640515956918514
+  }
+}
